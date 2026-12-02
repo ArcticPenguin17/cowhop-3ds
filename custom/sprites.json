@@ -1,0 +1,29 @@
+{
+ "sPlayerHeadItemIdle22": {
+  "w": 64,
+  "h": 64,
+  "ox": 32,
+  "oy": 64,
+  "frames": 3,
+  "speed": 30.0,
+  "speedtype": 0
+ },
+ "sPlayerHeadItemRun22": {
+  "w": 64,
+  "h": 64,
+  "ox": 32,
+  "oy": 64,
+  "frames": 4,
+  "speed": 30.0,
+  "speedtype": 0
+ },
+ "sPlayerHeadItemJump22": {
+  "w": 64,
+  "h": 64,
+  "ox": 32,
+  "oy": 64,
+  "frames": 2,
+  "speed": 30.0,
+  "speedtype": 0
+ }
+}

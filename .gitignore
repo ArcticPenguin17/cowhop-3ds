@@ -1,0 +1,21 @@
+# build output
+build/
+romfs/gfx/
+*.3dsx
+*.smdh
+*.elf
+*.cia
+*.map
+sd/
+release/
+__pycache__/
+
+# made by each build (they match one exact .cia, so they ship with releases instead)
+achievements/games/*/definitions.txt
+achievements/games/*/title.smdh
+
+# third-party tools you download yourself (see README: Installable .cia)
+makerom.exe
+makerom
+bannertool.exe
+bannertool
