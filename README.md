@@ -32,8 +32,7 @@ Both use the same save (`/3ds/cowhop/save.txt`). Sound needs your 3DS's DSP firm
 
 **Achievements:** with 3DS Achievements installed, the zip's `achievements` folder adds Cowhop's 15
 achievements, pictures and background. Only the HOME Menu (.cia) version is tracked, and the list
-matches that release's .cia only. Its in-game list opens with R + A + Left by default, which is also a
-normal Cowhop button combination, so you may want to pick other buttons in its settings.
+matches that release's .cia only.
 
 **Your own music:** put MP3s in `/3ds/cowhop/music/` and switch to Personal Radio on the radio page.
 
