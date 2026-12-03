@@ -8,6 +8,23 @@ port brings the full single-player game back, rebuilt in C for the 3DS, with sav
 > designs belong to their creators. If you're from Cowbelly Studio and want this taken down or
 > changed, please open an issue.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="screenshots/title.png" alt="Title screen" width="260"></td>
+    <td><img src="screenshots/launch-pad.png" alt="Launching from the city" width="260"></td>
+    <td><img src="screenshots/into-the-sunset.png" alt="Climbing into the sunset" width="260"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/top-screen-play.png" alt="Playing on the top screen" width="260"></td>
+    <td><img src="screenshots/pet-room.png" alt="Pet room" width="260"></td>
+    <td><img src="screenshots/radio.png" alt="Cowhop Radio" width="260"></td>
+  </tr>
+</table>
+
+<sub>Captured on real hardware.</sub>
+
 ## Features
 
 - The whole game: endless climbing through the city, sky and space, every enemy, box, chest,
