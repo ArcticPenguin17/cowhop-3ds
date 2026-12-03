@@ -21,6 +21,19 @@ port brings the full single-player game back, rebuilt in C for the 3DS, with sav
 
 ## Install
 
+### Quick install: scan with FBI
+
+<img src="cia/qr_install.png" alt="QR code: installs the latest cowhop.cia" width="180" align="right">
+
+On your 3DS, open **FBI**, choose **Remote Install → Scan QR Code**, and point the camera at this
+code. FBI downloads the latest `cowhop.cia` from the Releases page and installs it to the HOME Menu.
+(The code always points at the newest release, so it also installs updates.) For achievements, also
+copy the `achievements` folder from the release zip to your SD card.
+
+<br clear="right">
+
+### Install from the zip
+
 Download `Cowhop-v1.0.zip` from the [Releases](../../releases) page and copy everything inside it to
 the root of your SD card (merge the folders). Then pick one:
 
